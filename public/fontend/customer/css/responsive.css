@@ -1,0 +1,84 @@
+
+@media all and (min-width:992px){
+    .menu-hide{
+        display: flex;
+    }
+    .toggle-icon,.crose-icon{
+        display: none !important;
+    }
+}
+
+@media all and (max-width:992px){
+    
+    .toggle-icon {
+        display: block;
+    }
+    .menu-items{
+        position: absolute;
+        top: 0;
+        left: -550px;
+        max-width: 300px;
+        height: 100vh;
+        background-color: #fff;
+        box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+        padding: 20px;
+        z-index: 999;
+        transition: .5s;
+    }
+
+     .menu-items.open{
+         left: 0;
+     }
+     .menu-items .header-menu {
+        flex-direction: column;
+        align-items: flex-start;
+ 
+     }
+    .menu-items .header-menu  li{
+        padding: 10px  0;
+    }
+    .header-menu  {
+       justify-content: flex-start;
+    }
+    .menu-items .navbar{
+        justify-content: flex-start !important;
+    }
+   
+
+    .footer-bottom-content {
+        margin-top: 20px;
+    }
+    .social-link {
+        margin-top: 19px;
+    }
+    .social-link ul {
+        justify-content: center;
+    }
+    .copyright-text {
+        text-align: center;
+    }
+   
+}
+@media all and (max-width:767px){
+    .toggle-icon, .crose-icon {
+        font-size: 20px !important;
+        height: 41px;
+        width: 41px;
+        line-height: 40px;
+    }
+    .header-right .eBtn{
+        font-size: 15px;
+        padding: 9px 18px;
+    }
+    .logo img {
+        width: 82px;
+        height: 30px;
+    }
+   
+ 
+    
+    
+}
+@media all and (max-width:576px){
+    
+}
